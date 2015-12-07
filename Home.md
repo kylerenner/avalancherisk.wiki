@@ -8,6 +8,10 @@ Within the model, the elevation data and land classification data are clipped to
 
 An output containing values between zero and three will be produced with a value of three being much more likely to slide than a value of zero. 
 
-To install, download the Arc Toolbox (.tbx file) as well as the Python script (.py file). These files should have relative path names stored and should work if kept within the same folder.  
+To create a tooolbox, download the PythonScript. Then using ArcCatalog create a toolbox in the same folder. Name the toolbox appropriately and then create four parameters. The first 3 are inputs and must be created in this order:
+1) Elevation Data (Raster Layer)
+2) Land Classification Data (Raster Layer)
+3) Area of Interest (Shapefile)
 
+Then a fourth parameter must be specified, the output. The output should be a raster layer and set to the direction of 'output'.
 To run the tool, select the toolbox from within ArcMap Catalog function. Then input the data as necessary. 
